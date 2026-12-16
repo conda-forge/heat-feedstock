@@ -1,5 +1,5 @@
 {% set name = "heat" %}
-{% set version = "1.9.0" %}
+{% set version = "1.9.1" %}
 {% set cuda_compiler_version = os.environ.get('cuda_compiler_version', 'None') %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/heat-{{ version }}.tar.gz
-  sha256: cd5aacd7b8dccb2c47b7c088260503ae1eb1a3138048a4b687f48746f1a7f749
+  sha256: 6626268de5296092934caadbbc9a75950fa15bf0dbd82d35f9f143c0148bae5f
 
 build:
   number: 0
@@ -45,7 +45,7 @@ requirements:
     - setuptools
   run:
     - python
-    - numpy >=2.2,<2.5    
+    - numpy >=2.2,<2.5
     - openmpi
     - mpi4py >=3.1.0
     - pytorch >=2.6.0,<2.14.1
